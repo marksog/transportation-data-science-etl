@@ -1,0 +1,43 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets/
+
+# macOS and IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Contract materials
+submission/
+backup/
+
+# Source and generated data pending licensing review
+raw/
+external/
+processed/
+*.csv
+*.xlsx
+*.parquet
+*.db
+*.duckdb
+
+# Generated outputs
+*.log
+*.zip
